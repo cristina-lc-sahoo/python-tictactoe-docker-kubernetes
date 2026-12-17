@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <h1>TIC TAC TOE</h1>
+            <p>Two players. One winner.</p>
+        </header>
+
+        <section class="player-section">
+
+            <div class="player-card active" id="player-x">
+                <span class="player-label">PLAYER 1</span>
+                <span class="player-symbol">X</span>
+                <span class="player-status">Your turn</span>
+            </div>
+
+            <div class="player-card" id="player-o">
+                <span class="player-label">PLAYER 2</span>
+                <span class="player-symbol">O</span>
+                <span class="player-status">Waiting</span>
+            </div>
+
+        </section>
+
+        <section class="board" id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </section>
+
+        <section class="game-message">
+            <p id="status">Player X's turn</p>
+        </section>
+
+        <section class="game-controls">
+            <button id="new-game">New Game</button>
+            <button id="reset-game">Reset Board</button>
+        </section>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
+

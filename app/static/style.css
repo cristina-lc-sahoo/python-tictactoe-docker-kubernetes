@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+}
+
+.game-header {
+    margin-bottom: 30px;
+}
+
+.game-header h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.game-header p {
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+.player-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.player-card {
+    background: #1f2937;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.player-card.active {
+    border-color: #3b82f6;
+}
+
+.player-label {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.player-symbol {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+#player-x .player-symbol {
+    color: #60a5fa;
+}
+
+#player-o .player-symbol {
+    color: #34d399;
+}
+
+.player-status {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: #1f2937;
+    border: none;
+    border-radius: 12px;
+    font-size: 52px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.cell:hover:empty {
+    background: #374151;
+}
+
+.cell:disabled {
+    cursor: default;
+}
+
+.game-message {
+    background: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: #d1d5db;
+}
+
+.game-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.game-controls button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.game-controls button:hover {
+    background: #1d4ed8;
+}
+
+.game-controls button:last-child {
+    background: #374151;
+}
+
+.game-controls button:last-child:hover {
+    background: #4b5563;
+}
+
+@media (max-width: 400px) {
+    .game-header h1 {
+        font-size: 26px;
+    }
+
+    .cell {
+        font-size: 42px;
+    }
+}

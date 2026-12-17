@@ -1,0 +1,27 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: tictactoe
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: tictactoe
+
+  template:
+    metadata:
+      labels:
+        app: tictactoe
+
+    spec:
+      containers:
+        - name: tictactoe
+          image: tictactoe:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8000
+
